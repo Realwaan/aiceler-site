@@ -4,74 +4,112 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — YTUploader</title>
-  <style>
-    :root { color-scheme: dark light; --bg: #0b0d12; --card: #131722; --fg: #edf1f7; --muted: #98a2b3; --accent: #ff4d4f; --border: #232a3b; }
-    @media (prefers-color-scheme: light) {
-      :root { --bg: #f8fafc; --card: #ffffff; --fg: #0f172a; --muted: #475569; --accent: #dc2626; --border: #e2e8f0; }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
-    main { max-width: 780px; margin: 48px auto; padding: 0 20px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 20px; }
-    h1 { margin: 0 0 6px; font-size: 1.8rem; }
-    h2 { margin: 22px 0 8px; font-size: 1.1rem; }
-    p, li { color: var(--muted); }
-    strong, code { color: var(--fg); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    footer { font-size: 0.9rem; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <main>
-    <div class="card">
-      <h1>Privacy Policy</h1>
-      <p><strong>Effective Date:</strong> November 29, 2026 · <strong>Application:</strong> YTUploader (aiceler.space)</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span>YTUploader</span>
+      </a>
 
-      <h2>1. Overview</h2>
-      <p>
-        YTUploader uses Google OAuth 2.0 and the YouTube API Services solely to perform actions explicitly initiated
-        and authorized by the channel owner.
-      </p>
-
-      <h2>2. Google &amp; YouTube Data Accessed</h2>
-      <p>When you authorize a YouTube channel, YTUploader requests only the following OAuth scopes:</p>
-      <ul>
-        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Upload and publish video files and metadata you configure.</li>
-        <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Read basic channel identifiers, title, handle, and country for connected channels.</li>
-        <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code> — Read aggregated channel view and watch-time metrics by country.</li>
-      </ul>
-
-      <h2>3. How Data Is Used &amp; Stored</h2>
-      <ul>
-        <li>OAuth access and refresh tokens are stored locally in the operator's controlled environment solely to authenticate uploads and refresh channel analytics.</li>
-        <li>YTUploader does <strong>not</strong> sell, rent, share, or transfer Google user data to third parties or advertising networks.</li>
-        <li>YTUploader does <strong>not</strong> use Google user data to train generalized AI/ML models.</li>
-      </ul>
-
-      <h2>4. Google API Services User Data Policy</h2>
-      <p>
-        YTUploader's use and transfer to any other app of information received from Google APIs will adhere to the
-        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
-        including the Limited Use requirements.
-      </p>
-
-      <h2>5. Revoking Access &amp; Data Deletion</h2>
-      <p>
-        You may revoke YTUploader's access at any time from your
-        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>
-        page, or request deletion of stored channel tokens and metadata by emailing
-        <a href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a>.
-      </p>
-
-      <h2>6. Contact</h2>
-      <p>For privacy inquiries: <a href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a></p>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="hide-sm" href="/privacy.html" aria-current="page">Privacy</a>
+        <a class="hide-sm" href="/terms.html">Terms</a>
+        <a class="nav-cta" href="mailto:marcandreiregulacion@gmail.com">Support</a>
+      </nav>
     </div>
+  </header>
 
-    <footer>
-      <a href="/">Home</a>
-      <a href="/terms.html">Terms of Service</a>
-    </footer>
+  <main class="doc-main">
+    <div class="wrap">
+      <article class="doc-article">
+        <h1>Privacy Policy</h1>
+        <p class="doc-meta">Effective November 29, 2026 · Application: YTUploader (aiceler.space)</p>
+
+        <section class="doc-section">
+          <h2>1. Overview</h2>
+          <p>
+            YTUploader uses Google OAuth 2.0 and YouTube API Services strictly to execute channel publishing and reporting actions initiated by the authorizing channel owner.
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>2. Google &amp; YouTube Data Accessed</h2>
+          <p>When you connect a YouTube channel, YTUploader requests only these three scopes:</p>
+          <table class="scope-table">
+            <thead>
+              <tr>
+                <th>OAuth scope</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>https://www.googleapis.com/auth/youtube.upload</code></td>
+                <td>Upload and publish video files and metadata configured by the creator</td>
+              </tr>
+              <tr>
+                <td><code>https://www.googleapis.com/auth/youtube.readonly</code></td>
+                <td>Read channel identifier, title, handle, and country for connected channels</td>
+              </tr>
+              <tr>
+                <td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td>
+                <td>Read aggregated channel views and watch-time metrics grouped by country</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="doc-section">
+          <h2>3. Storage &amp; Data Sharing</h2>
+          <ul>
+            <li>OAuth access and refresh tokens are stored locally in the operator's controlled environment solely to authenticate scheduled uploads and refresh channel analytics.</li>
+            <li>YTUploader does not sell, rent, share, or transfer Google user data to third parties, brokers, or advertising networks.</li>
+            <li>YTUploader does not use Google user data to train generalized AI or machine learning models.</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2>4. Google API Services User Data Policy</h2>
+          <p>
+            YTUploader's use and transfer to any other app of information received from Google APIs adheres to the
+            <a class="doc-link" href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+            including the Limited Use requirements.
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>5. Revocation &amp; Deletion</h2>
+          <p>
+            You can revoke YTUploader's access at any time in
+            <a class="doc-link" href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>,
+            or request deletion of stored channel tokens and metadata at
+            <a class="doc-link" href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a>.
+          </p>
+        </section>
+      </article>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>YTUploader · aiceler.space</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/terms.html">Terms of service</a>
+        <a href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

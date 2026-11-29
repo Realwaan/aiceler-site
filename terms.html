@@ -4,47 +4,80 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Terms of Service — YTUploader</title>
-  <style>
-    :root { color-scheme: dark light; --bg: #0b0d12; --card: #131722; --fg: #edf1f7; --muted: #98a2b3; --accent: #ff4d4f; --border: #232a3b; }
-    @media (prefers-color-scheme: light) {
-      :root { --bg: #f8fafc; --card: #ffffff; --fg: #0f172a; --muted: #475569; --accent: #dc2626; --border: #e2e8f0; }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
-    main { max-width: 780px; margin: 48px auto; padding: 0 20px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 20px; }
-    h1 { margin: 0 0 6px; font-size: 1.8rem; }
-    h2 { margin: 22px 0 8px; font-size: 1.1rem; }
-    p, li { color: var(--muted); }
-    strong { color: var(--fg); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    footer { font-size: 0.9rem; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <main>
-    <div class="card">
-      <h1>Terms of Service</h1>
-      <p><strong>Effective Date:</strong> November 29, 2026 · <strong>Application:</strong> YTUploader (aiceler.space)</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span>YTUploader</span>
+      </a>
 
-      <h2>1. Acceptance</h2>
-      <p>By authorizing a YouTube channel with YTUploader, you agree to these Terms and to the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</p>
-
-      <h2>2. Authorized Use</h2>
-      <p>You confirm that you own or have permission to upload and manage content for any YouTube channel connected through YTUploader, and that all uploaded videos comply with YouTube Community Guidelines and applicable laws.</p>
-
-      <h2>3. Service Availability</h2>
-      <p>YTUploader is provided "as is" without warranties of uninterrupted availability. You may disconnect channels or revoke access at any time via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.</p>
-
-      <h2>4. Contact</h2>
-      <p>Questions: <a href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a></p>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="hide-sm" href="/privacy.html">Privacy</a>
+        <a class="hide-sm" href="/terms.html" aria-current="page">Terms</a>
+        <a class="nav-cta" href="mailto:marcandreiregulacion@gmail.com">Support</a>
+      </nav>
     </div>
+  </header>
 
-    <footer>
-      <a href="/">Home</a>
-      <a href="/privacy.html">Privacy Policy</a>
-    </footer>
+  <main class="doc-main">
+    <div class="wrap">
+      <article class="doc-article">
+        <h1>Terms of Service</h1>
+        <p class="doc-meta">Effective November 29, 2026 · Application: YTUploader (aiceler.space)</p>
+
+        <section class="doc-section">
+          <h2>1. Acceptance</h2>
+          <p>
+            By connecting a YouTube channel with YTUploader, you agree to these Terms and to the
+            <a class="doc-link" href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>2. Authorized Use</h2>
+          <p>
+            You confirm that you own or hold permission to publish and manage content for each connected YouTube channel, and that uploaded videos comply with YouTube Community Guidelines and applicable law.
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>3. Availability &amp; Disconnection</h2>
+          <p>
+            YTUploader is provided as is without warranty of uninterrupted operation. You can disconnect any channel or revoke access at any time via
+            <a class="doc-link" href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>4. Contact</h2>
+          <p>
+            Questions regarding these Terms: <a class="doc-link" href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a>.
+          </p>
+        </section>
+      </article>
+    </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>YTUploader · aiceler.space</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/privacy.html">Privacy policy</a>
+        <a href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

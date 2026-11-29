@@ -4,54 +4,207 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>YTUploader — Creator Video Publishing &amp; Analytics</title>
-  <style>
-    :root { color-scheme: dark light; --bg: #0b0d12; --card: #131722; --fg: #edf1f7; --muted: #98a2b3; --accent: #ff4d4f; --border: #232a3b; }
-    @media (prefers-color-scheme: light) {
-      :root { --bg: #f8fafc; --card: #ffffff; --fg: #0f172a; --muted: #475569; --accent: #dc2626; --border: #e2e8f0; }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
-    main { max-width: 780px; margin: 48px auto; padding: 0 20px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 20px; }
-    h1 { margin: 0 0 8px; font-size: 1.9rem; }
-    h2 { margin: 22px 0 8px; font-size: 1.15rem; }
-    p, li { color: var(--muted); }
-    strong { color: var(--fg); }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .badge { display: inline-block; font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); color: var(--fg); margin-bottom: 12px; }
-    footer { font-size: 0.9rem; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <main>
-    <div class="card">
-      <span class="badge">YTUploader · aiceler.space</span>
-      <h1>YTUploader</h1>
-      <p>
-        <strong>YTUploader</strong> is a creator publishing and channel analytics tool that lets authorized YouTube
-        creators connect their channels, upload and schedule short-form and long-form videos, and monitor channel
-        audience analytics in one workflow.
-      </p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span>YTUploader</span>
+      </a>
 
-      <h2>Core Capabilities</h2>
-      <ul>
-        <li><strong>Channel Connection:</strong> OAuth 2.0 authorization per creator-approved YouTube channel.</li>
-        <li><strong>Video Publishing:</strong> Upload creator-approved video files with titles, descriptions, tags, and publish privacy/schedule settings.</li>
-        <li><strong>Channel Analytics:</strong> View channel metadata and per-country performance metrics for connected channels.</li>
-      </ul>
-
-      <h2>Support &amp; Contact</h2>
-      <p>
-        Questions or access support: <a href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a>
-      </p>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="hide-sm" href="/privacy.html">Privacy</a>
+        <a class="hide-sm" href="/terms.html">Terms</a>
+        <a class="nav-cta" href="mailto:marcandreiregulacion@gmail.com">Support</a>
+      </nav>
     </div>
+  </header>
 
-    <footer>
-      <a href="/privacy.html">Privacy Policy</a>
-      <a href="/terms.html">Terms of Service</a>
-      <span>© 2026 YTUploader (aiceler.space)</span>
-    </footer>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-enter">
+        <div class="hero-top">
+          <div class="hero-meta">
+            <span class="tally-dot" aria-hidden="true"></span>
+            <span>aiceler.space · YouTube OAuth Publisher</span>
+          </div>
+          <h1>Publish and track creator channels from one schedule</h1>
+          <p class="hero-sub">
+            YTUploader connects creator-authorized YouTube channels over OAuth 2.0 to upload scheduled videos and review regional audience analytics in one workspace.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="/privacy.html">Privacy policy</a>
+            <a class="btn-secondary" href="mailto:marcandreiregulacion@gmail.com">Contact support</a>
+          </div>
+        </div>
+
+        <div class="preview-shell" aria-label="YTUploader schedule and analytics preview">
+          <div class="preview-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span>Publish Queue · 3 channels</span>
+            <span class="preview-period">Nov 2026</span>
+          </div>
+
+          <div class="preview-grid">
+            <aside class="preview-sidebar" aria-label="Workspace sections">
+              <div class="sidebar-group-label">Publishing</div>
+              <div class="sidebar-item active">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <span>Queue</span>
+                <span class="count">4</span>
+              </div>
+              <div class="sidebar-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <span>Schedule</span>
+                <span class="count">12</span>
+              </div>
+              <div class="sidebar-group-label">Workspace</div>
+              <div class="sidebar-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span>Channels</span>
+                <span class="count">3</span>
+              </div>
+              <div class="sidebar-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                <span>Analytics</span>
+              </div>
+            </aside>
+
+            <div class="preview-main">
+              <div class="panel-card">
+                <div class="panel-head">
+                  <h2 class="panel-title">Scheduled uploads</h2>
+                  <span class="panel-meta">UTC+00</span>
+                </div>
+                <div class="queue-list">
+                  <div class="queue-row selected">
+                    <span class="status-dot live" title="Uploading"></span>
+                    <span class="queue-title">Studio desk cable routing teardown</span>
+                    <span class="queue-channel">@craftcut</span>
+                    <span class="timecode">00:58</span>
+                  </div>
+                  <div class="queue-row">
+                    <span class="status-dot done" title="Published"></span>
+                    <span class="queue-title">Color grading lut comparison</span>
+                    <span class="queue-channel">@fieldnotes</span>
+                    <span class="timecode">00:44</span>
+                  </div>
+                  <div class="queue-row">
+                    <span class="status-dot wait" title="Scheduled"></span>
+                    <span class="queue-title">Field mic wind test at harbor</span>
+                    <span class="queue-channel">@fieldnotes</span>
+                    <span class="timecode">08:14</span>
+                  </div>
+                  <div class="queue-row">
+                    <span class="status-dot wait" title="Scheduled"></span>
+                    <span class="queue-title">Keyframe pacing breakdown</span>
+                    <span class="queue-channel">@studioreel</span>
+                    <span class="timecode">00:52</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="panel-card">
+                <div class="panel-head">
+                  <h2 class="panel-title">Tier-1 view share</h2>
+                  <span class="panel-meta">28d</span>
+                </div>
+                <div class="metric-big">85.3%</div>
+                <div class="metric-delta">+4.1% vs prior 28d</div>
+                <div class="region-bars">
+                  <div class="region-row">
+                    <div class="region-labels">
+                      <span class="region-name">United States</span>
+                      <span class="region-val">48.2%</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill lead" style="width: 48.2%;"></div></div>
+                  </div>
+                  <div class="region-row">
+                    <div class="region-labels">
+                      <span class="region-name">United Kingdom</span>
+                      <span class="region-val">16.4%</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 16.4%;"></div></div>
+                  </div>
+                  <div class="region-row">
+                    <div class="region-labels">
+                      <span class="region-name">Canada</span>
+                      <span class="region-val">11.8%</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 11.8%;"></div></div>
+                  </div>
+                  <div class="region-row">
+                    <div class="region-labels">
+                      <span class="region-name">Australia</span>
+                      <span class="region-val">8.9%</span>
+                    </div>
+                    <div class="bar-track"><div class="bar-fill" style="width: 8.9%;"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Built around explicit channel consent</h2>
+          <p>Three read and upload scopes, stored locally for creator-approved publishing</p>
+        </div>
+
+        <div class="cap-grid">
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Per-channel OAuth</h3>
+            <p>Each connected YouTube channel grants scoped access independently and can be revoked anytime from Google Account Permissions</p>
+          </article>
+
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <h3>Scheduled uploads</h3>
+            <p>Uploads approved Shorts and standard videos with configured titles, descriptions, tags, and publish timestamps</p>
+          </article>
+
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>Country analytics</h3>
+            <p>Reads aggregated view counts and watch minutes by country from YouTube Analytics v2 without exposing viewer identity</p>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>YTUploader · aiceler.space</span>
+      <div class="footer-links">
+        <a href="/privacy.html">Privacy policy</a>
+        <a href="/terms.html">Terms of service</a>
+        <a href="mailto:marcandreiregulacion@gmail.com">marcandreiregulacion@gmail.com</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
