@@ -737,4 +737,14 @@ button:focus-visible {
   .nav-links .hide-sm {
     display: none;
   }
+  .window-dots {
+    display: none;
+  }
+  .queue-row {
+    grid-template-columns: 12px 1fr auto;
+    gap: 8px;
+  }
+  .queue-channel {
+    display: none;
+  }
 }
